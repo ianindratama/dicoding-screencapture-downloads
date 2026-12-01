@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Dicoding Daily Task Screen Capture (macOS arm64)</title>
+    <description>Apple Silicon internal pilot update feed.</description>
+    <language>en</language>
+    <item>
+      <title>Version 2.0.0</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <enclosure sparkle:os="macos" url="https://github.com/ianindratama/dicoding-screencapture-downloads/releases/download/v2.0.0-2/Dicoding-Daily-Task-Screen-Capture-2.0.0-2-arm64.zip"
+                 length="29526658"
+                 type="application/octet-stream"
+                 sparkle:edSignature="0zUT18QdDCK7wPfu8FEVwFQDZKgmh0gsZt6x2dXDRWXSWbSJ8GVydJttW/4QhEhxShv1C0dbKdAWFPzc9S17CQ==" />
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    </item>
+  </channel>
+</rss>

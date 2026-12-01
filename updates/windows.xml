@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Dicoding Daily Task Screen Capture (Windows x64)</title>
+    <description>Current-user Windows pilot update feed.</description>
+    <language>en</language>
+    <item>
+      <title>Version 2.0.0</title>
+      <sparkle:version>2.0.0+2</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/ianindratama/dicoding-screencapture-downloads/releases/download/v2.0.0-2/Dicoding-Daily-Task-Screen-Capture-2.0.0-2-windows-x64-setup.exe"
+                 sparkle:version="2.0.0+2"
+                 sparkle:os="windows-x64"
+                 sparkle:edSignature="j5Q7nnYX5gLoNgzeMlqLeO7xOsHQAYtn+XeQV0gAWqeUP6nkuMlj3MyZ2GBRMoFYtGscBxbNSi3bDUpUrfjcCA=="
+                 length="60027259"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
